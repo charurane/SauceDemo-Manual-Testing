@@ -37,8 +37,23 @@ The following modules were tested:
 All 36 executed test cases passed. No defects were identified in the tested scenarios.
 
 ## Project Documents
-- Master Test Cases and Execution Results (Excel)
-- Test Summary Report
+
+| Document | Description |
+|---|---|
+| SauceDemo_Test_Plan.docx | Testing objectives, scope, approach, environment and testing criteria |
+| SauceDemo_Master_Test_Cases.xlsx | 36 test cases with execution steps, expected results, actual results and status |
+| Test Summary Report | Overall test execution results and conclusion |
+
+## Test Execution Summary
+
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 36 |
+| Passed | 36 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Pass Rate | 100% |
 
 ## Conclusion
 The tested functionalities worked as expected during execution. Testing was limited to the scenarios covered in this project.
